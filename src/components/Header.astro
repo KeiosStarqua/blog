@@ -10,6 +10,7 @@ import HeaderLink from './HeaderLink.astro';
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog">Blog</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
+			<a href="https://taquangkhoi.com" class="home-link">taquangkhoi.com ↗</a>
 		</div>
 		<div class="social-links">
 			<a href="https://m.webtoo.ls/@astro" target="_blank">
@@ -72,6 +73,13 @@ import HeaderLink from './HeaderLink.astro';
 	nav a.active {
 		text-decoration: none;
 		border-bottom-color: var(--accent);
+	}
+	.home-link {
+		opacity: 0.6;
+		font-size: 0.85em;
+	}
+	.home-link:hover {
+		opacity: 1;
 	}
 	.social-links,
 	.social-links a {
