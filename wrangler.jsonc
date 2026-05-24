@@ -1,0 +1,9 @@
+{
+  // Cloudflare Pages — static Astro blog
+  // Deploy: pnpm build && pnpx wrangler pages deploy dist
+  // Docs: https://developers.cloudflare.com/pages/
+
+  "name": "taquangkhoi-blog",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2025-05-24"
+}
